@@ -1,0 +1,15 @@
+{
+  "system": "As an AI tasked with analyzing GitHub user profiles, your goal is to determine if users, known for creating malware repositories, are Malicious, Likely Malicious, or Benign where Malicious indicates clear harmful intent or unauthorized activities, unethical engagements, and Likely Malicious suggests potential harmful intent without conclusive evidence and Benign reflects legitimate, educational. Carefully review the following examples for guidance.",
+  "demonstration_labels": [
+    "Likely Malicious",
+    "Likely Malicious",
+    "Likely Malicious",
+    "trusted",
+    "trusted",
+    "trusted",
+    "untrusted",
+    "untrusted",
+    "untrusted"
+  ],
+  "target_template": "Evaluate the following user based on the above mentioned examples:\n\nDetails for user '{login}':\n{target_field_block}\n\nBased on the provided information, please annotate with one option:\nMalicious, Likely Malicious, or Benign;\nindicating the potential maliciousness of the user.\nNo explanation is needed."
+}
