@@ -1,0 +1,17 @@
+stratum,frame,base,added,selected,completed,determinate
+c3|c1_relaxed,14,0,14,14,14,14
+c3|c1_stricter_multi_repo,196,5,2,7,7,7
+c3|c1_stricter_single_repo,2284,78,0,78,78,77
+c3|c2_relaxed,150,5,6,11,11,11
+c3|c2_stricter,126,3,12,15,15,15
+c3|c3_likely_to_benign,769,27,73,100,100,100
+c3|c3_stricter,32,0,32,32,32,31
+c3|other_edited,1413,30,0,30,30,28
+c3|other_unchanged,16,2,0,2,2,2
+outside_c3|c1_relaxed,19,0,19,19,19,18
+outside_c3|c1_stricter_multi_repo,368,5,8,13,13,13
+outside_c3|c1_stricter_single_repo,3608,66,0,66,66,66
+outside_c3|c2_relaxed,1185,24,65,89,89,89
+outside_c3|c2_stricter,211,2,23,25,25,25
+outside_c3|other_edited,2572,53,0,53,53,52
+outside_c3|other_unchanged,37,0,0,0,0,0

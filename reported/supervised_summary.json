@@ -99,5 +99,14 @@
     }
   },
   "all35_update_date_contribution": 0.479826,
-  "populations": null
+  "populations": {
+    "V": 295,
+    "V_positive": 101,
+    "T": 251,
+    "T_positive": 151,
+    "VP": 147,
+    "VP_positive": 53,
+    "frame_5000": 5000,
+    "Rstar": 4831
+  }
 }

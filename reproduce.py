@@ -9,6 +9,11 @@ from pathlib import Path
 import numpy as np
 
 from analysis.paired import summarize
+from analysis.glm import summarize_glm
+from analysis.margins import paired_tests
+from analysis.supplement import check_design, reference_metrics
+from analysis.tables import save_tables, table8
+from analysis.supervised import aggregate_scores
 from protocols.scoring import majority_label
 
 ROOT = Path(__file__).resolve().parent
@@ -126,20 +131,111 @@ def compute(fresh):
         require(np.allclose(estimates['placebo'][key]['CI95'], placebo['intervals'][old], atol=1e-6), key)
     units = {k: np.percentile([int(r[k]) for r in frame], [25, 50, 75]).tolist()
              for k in ('profile_units', 'bundle_units')}
-    return {'evaluation_accounts': len(rows), 'enriched_accounts': len(frame),
-            'model_distributions': model, 'protocol_transitions': paired,
-            'operator_comparisons': operator, 'paired_effects': estimates,
-            'nominal_units_quartiles': units,
-            'structured_profiles_changed': sum(int(r['structured_fields_changed']) for r in rows),
-            'pca': pca()}
+    second = summarize_glm(frame, ROOT / "data", fresh)
+    design = check_design(
+        rows,
+        frame,
+        ROOT / "data",
+        read_json("data/demonstration_overlap.json"),
+        operator["R07->R10"],
+    )
+    appendix = read_json("reported/appendix.json")
+    require(
+        design["field_exposure"] == appendix["profile_field_exposure"], "Field exposure"
+    )
+    require(
+        np.isclose(
+            design["both_all_five"]["difference"],
+            archive["composition"]["same_accounts_allfive_both"]["difference"],
+        )
+        and np.isclose(
+            design["vote_mass_net_difference"],
+            archive["composition"]["vote_mass_all_5000"]["difference"],
+        ),
+        "Figure 3 composition",
+    )
+    for subset, arms in design["sensitivity"].items():
+        archived = appendix["sensitivity"][subset]["denominators"]
+        for arm, groups in arms.items():
+            for group, cell in groups.items():
+                expected = archived[arm][group]
+                require(
+                    (cell["n"], cell["changed"], cell["released"])
+                    == (
+                        expected["any_change"]["denominator"],
+                        expected["any_change"]["count"],
+                        expected["becomes_Benign"]["count"],
+                    ),
+                    subset,
+                )
+    require(
+        second["W_labelled"] == 4999
+        and second["repeat_subsets"]["W_and_P_repeat_overlap"] == 1401,
+        "GLM response and repeat coverage",
+    )
+    require(
+        np.allclose(
+            [
+                second["own_flagged"][c]["net"]["point"]
+                for c in ("profile", "enriched", "full_bundle_C4")
+            ],
+            [0.3405, 0.1939, 0.5138],
+            atol=0.00005,
+        ),
+        "GLM net release",
+    )
+    reference = reference_metrics(
+        read_json("reported/reference_summary.json"),
+        read_json("reported/glm53_reference.json"),
+    )
+    return {
+        "evaluation_accounts": len(rows),
+        "enriched_accounts": len(frame),
+        "glm53": second,
+        "table_8": table8(frame, estimates, second),
+        "design_checks": design,
+        "reference_metrics": reference,
+        "paired_tests": paired_tests(paired),
+        "supervised": aggregate_scores(
+            ROOT / "data", read_json("reported/supervised_summary.json")
+        ),
+        "model_distributions": model,
+        "protocol_transitions": paired,
+        "operator_comparisons": operator,
+        "paired_effects": estimates,
+        "nominal_units_quartiles": units,
+        "structured_profiles_changed": sum(
+            int(r["structured_fields_changed"]) for r in rows
+        ),
+        "pca": pca(),
+    }
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Recompute the public account-risk audit measurements.')
     parser.add_argument('--resample', action='store_true', help='Also draw fresh paired bootstrap samples.')
     parser.add_argument('--output', type=Path, help='Save the full machine-readable results as JSON.')
+    parser.add_argument(
+        "--tables", type=Path, help="Write Tables 8, S10, S22 and S23 as CSV."
+    )
+    parser.add_argument(
+        "--figures",
+        type=Path,
+        help="Render the five paper figures as PDFs (requires matplotlib).",
+    )
     args = parser.parse_args()
     result = compute(args.resample)
+    if args.tables:
+        save_tables(args.tables, result)
+    if args.figures:
+        from analysis.figures import render
+
+        render(
+            args.figures,
+            result,
+            read_json("reported/paired_edits.json"),
+            read_json("reported/reference_summary.json")["final_reference"],
+        )
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + '\n', encoding='utf-8')
@@ -150,3 +246,7 @@ if __name__ == '__main__':
         lo, hi = np.array(value['CI95']) * 100
         print(f"{key:30} {100 * value['estimate']:6.2f}   95% CI [{lo:.2f}, {hi:.2f}]")
     print('Verified file hashes, recorded pluralities, published comparisons and PCA rankings.')
+    contrast = result["glm53"]["differences"]["net_enriched_minus_profile"]
+    print(
+        f"GLM-5.3 matched minus profile: {100 * contrast['point']:.2f} pp, 95% CI [{100 * contrast['CI95'][0]:.2f}, {100 * contrast['CI95'][1]:.2f}]"
+    )

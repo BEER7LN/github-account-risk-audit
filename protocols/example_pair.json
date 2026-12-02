@@ -1,0 +1,4 @@
+{
+  "before": {"value_a": 2, "value_b": null, "value_c": true},
+  "after": {"value_a": 2, "value_b": 0, "value_c": false}
+}
