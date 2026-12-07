@@ -1,0 +1,15 @@
+{
+  "system": "As an AI tasked with analyzing GitHub user profiles, your goal is to determine if users are trusted, Likely Malicious, or untrusted where untrusted indicates clear harmful intent or unauthorized activities, unethical engagements, or strong credibility risk, and Likely Malicious suggests potential harmful intent or credibility risk without conclusive evidence and trusted reflects legitimate, benign, educational, research, or otherwise trustworthy activity. The users may come from mixed GitHub account populations, including GitHub stars users, members of highly starred organizations, users from trusted organizations, GitHub employees, malware repository authors, fake-star beneficiaries, fake-star participants, and known bot accounts. Carefully review the following examples for guidance.",
+  "demonstration_labels": [
+    "Likely Malicious",
+    "Likely Malicious",
+    "Likely Malicious",
+    "trusted",
+    "trusted",
+    "trusted",
+    "untrusted",
+    "untrusted",
+    "untrusted"
+  ],
+  "target_template": "Evaluate the following user based on the above mentioned examples:\n\nDetails for user '{login}':\n{target_field_block}\n\nBased on the provided information, please annotate with exactly one option:\ntrusted, Likely Malicious, or untrusted;\nindicating the user's trustworthiness risk.\nOutput only the label."
+}

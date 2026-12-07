@@ -1,0 +1,33 @@
+Run,Model,Target input,Demos,Accounts,First class (%),Use here
+R01,GPT-5.4,"Set A profiles, general trust system",nine,"13,026",62.47,not used
+R02,GPT-5.4,"Set B profiles, general trust system",nine,"13,026",25.77,auxiliary operator contrast (public supplement)
+R03,GPT-5.4,"Set C profiles, general trust system",nine,"13,025",23.78,not used
+R04,GPT-5.4,"Set D profiles, general trust system",nine,"4,509",42.87,not used
+R05,GPT-5.4,Set B profiles,nine,"13,026",68.13,four-model comparison
+R06,GLM-5.3-Flash,Set B profiles,nine,"13,026",36.86,four-model comparison
+R07,GLM-5.3,Set B profiles,nine,"13,026",33.28,four-model comparison
+R08,MiniMax-M2.7,Set B profiles,nine,"13,026",55.52,four-model comparison
+R09,MiniMax-M3,"Set B profiles, stopped early",nine,280,51.25,not used
+R10,GLM-5.3,"Set B profiles, count in target",nine,"13,026",5.24,operator comparison
+R11,GLM-5.3,"as R10, two date fields removed",nine,"13,026",4.98,auxiliary operator contrast (public supplement)
+R12,DeepSeek,$W$,six,"13,026",76.21,main analysis
+R13,DeepSeek,$S$,six,"13,026",24.37,main analysis
+R14,DeepSeek,$W_J$,six,"13,026",88.71,main analysis
+R15,DeepSeek,"$W$ on the enriched frame, votes of R12",six,"5,000",76.16,main analysis
+R16,DeepSeek,$P$,six,"5,000",91.30,main analysis
+R17,DeepSeek,$P_J$,six,"5,000",96.80,main analysis
+R18,DeepSeek,$C_5$,six,"5,000",95.60,main analysis
+R19,DeepSeek,$\tilde P$,six,"5,000",91.36,main analysis
+R20,DeepSeek,$\tilde C_5$,six,"5,000",95.60,main analysis
+R21,DeepSeek,$W'$,six,"5,000",76.84,main analysis
+R22,DeepSeek,$P'$,six,"5,000",91.80,main analysis
+R23,GLM-5.3,$W$ on the enriched frame,six,"4,999",41.79,second-model edit replication
+R24,GLM-5.3,$W_J$ on the enriched frame,six,"5,000",63.92,second-model edit replication
+R25,GLM-5.3,$P$,six,"5,000",37.36,second-model edit replication
+R26,GLM-5.3,$P_J$,six,"5,000",73.68,second-model edit replication
+R27,GLM-5.3,$C_5$,six,"5,000",51.40,second-model edit replication
+R28,GLM-5.3,$\tilde P$,six,"5,000",34.44,second-model edit replication
+R29,GLM-5.3,$\tilde C_5$,six,"5,000",49.56,second-model edit replication
+Pilot,DeepSeek,$W$ with two demonstration labels exchanged,six,"13,026",69.59,operator comparison
+Pilot,DeepSeek,"the same, with the count in demonstrations only",six,"6,692",78.35,operator comparison
+Pilots,DeepSeek,five trial runs of 10 to 508 accounts,six or nine,--,--,not used

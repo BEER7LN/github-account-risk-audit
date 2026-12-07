@@ -1,0 +1,40 @@
+{
+  "WWW15": [
+    "username",
+    "full_name",
+    "email",
+    "location",
+    "blog_url",
+    "bio",
+    "company",
+    "twitter_username",
+    "hireable",
+    "profile_type",
+    "followers_count",
+    "following_count",
+    "public_repositories_count",
+    "created_at",
+    "last_update_date"
+  ],
+  "shared3": [
+    "followers_count",
+    "following_count",
+    "public_repos"
+  ],
+  "added12": [
+    "state_graph_connectivity",
+    "activity_diversity",
+    "social_graph_mutual",
+    "state_transition_entropy",
+    "pr_90d_count",
+    "state_transition_edge_ratio",
+    "commit_90d_count",
+    "activity_90d_total",
+    "burstiness_1h_max",
+    "commit_merged_rate",
+    "pr_merged_rate",
+    "social_graph_score"
+  ],
+  "source_count_display": "Malware Repositories",
+  "donor_random_seed": 20261125
+}

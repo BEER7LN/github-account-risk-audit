@@ -1,0 +1,158 @@
+{
+  "label_order": [
+    "B",
+    "L",
+    "M"
+  ],
+  "before": "R07",
+  "after": "R10",
+  "excluded_transition_counts": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "selection_pool_sizes": {
+    "Benign": 147,
+    "Likely Malicious": 45,
+    "Malicious": 245
+  },
+  "six_example_positions": [
+    {
+      "position": 1,
+      "W": {
+        "label": "Benign",
+        "count": null
+      },
+      "S": {
+        "label": "Benign",
+        "count": 1
+      },
+      "v10.1": {
+        "label": "Benign",
+        "count": null
+      },
+      "demo_count": {
+        "label": "Benign",
+        "count": 1
+      }
+    },
+    {
+      "position": 2,
+      "W": {
+        "label": "Benign",
+        "count": null
+      },
+      "S": {
+        "label": "Benign",
+        "count": 2
+      },
+      "v10.1": {
+        "label": "Benign",
+        "count": null
+      },
+      "demo_count": {
+        "label": "Benign",
+        "count": 2
+      }
+    },
+    {
+      "position": 3,
+      "W": {
+        "label": "Likely Malicious",
+        "count": null
+      },
+      "S": {
+        "label": "Likely Malicious",
+        "count": 2
+      },
+      "v10.1": {
+        "label": "Likely Malicious",
+        "count": null
+      },
+      "demo_count": {
+        "label": "Likely Malicious",
+        "count": 2
+      }
+    },
+    {
+      "position": 4,
+      "W": {
+        "label": "Malicious",
+        "count": null
+      },
+      "S": {
+        "label": "Malicious",
+        "count": 3
+      },
+      "v10.1": {
+        "label": "Likely Malicious",
+        "count": null
+      },
+      "demo_count": {
+        "label": "Likely Malicious",
+        "count": 3
+      }
+    },
+    {
+      "position": 5,
+      "W": {
+        "label": "Likely Malicious",
+        "count": null
+      },
+      "S": {
+        "label": "Likely Malicious",
+        "count": 1
+      },
+      "v10.1": {
+        "label": "Malicious",
+        "count": null
+      },
+      "demo_count": {
+        "label": "Malicious",
+        "count": 1
+      }
+    },
+    {
+      "position": 6,
+      "W": {
+        "label": "Malicious",
+        "count": null
+      },
+      "S": {
+        "label": "Malicious",
+        "count": 2
+      },
+      "v10.1": {
+        "label": "Malicious",
+        "count": null
+      },
+      "demo_count": {
+        "label": "Malicious",
+        "count": 2
+      }
+    }
+  ],
+  "excluded_flagged": {
+    "R05": 0,
+    "R06": 1,
+    "R07": 1,
+    "R08": 0,
+    "R10": 2,
+    "R11": 1,
+    "W": 0,
+    "S": 0,
+    "v10.1": 0
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "abc": {
+    "n": 38955,
+    "features": 36,
+    "variance_ratios": [
+      0.2285394396724663,
+      0.11782487378367441,
+      0.060601489028644304,
+      0.04187258503930605,
+      0.04035173230891293
+    ],
+    "retained_variance": 0.48919011983300403,
+    "top15": [
+      "state_graph_connectivity",
+      "pr_90d_count",
+      "activity_diversity",
+      "state_transition_entropy",
+      "activity_90d_total",
+      "state_transition_edge_ratio",
+      "burstiness_1h_max",
+      "followers_count",
+      "following_count",
+      "commit_90d_count",
+      "social_graph_mutual",
+      "commit_merged_rate",
+      "pr_merged_rate",
+      "public_gists",
+      "public_repos"
+    ]
+  },
+  "ab": {
+    "n": 25941,
+    "features": 35,
+    "variance_ratios": [
+      0.2798266617246109,
+      0.09788742953207638,
+      0.05423483500529289,
+      0.045236671020381584,
+      0.04065423548161865
+    ],
+    "retained_variance": 0.5178398327639805,
+    "top15": [
+      "state_graph_connectivity",
+      "activity_diversity",
+      "social_graph_mutual",
+      "state_transition_entropy",
+      "pr_90d_count",
+      "state_transition_edge_ratio",
+      "following_count",
+      "commit_90d_count",
+      "activity_90d_total",
+      "burstiness_1h_max",
+      "followers_count",
+      "commit_merged_rate",
+      "pr_merged_rate",
+      "public_repos",
+      "social_graph_score"
+    ]
+  }
+}

@@ -1,0 +1,661 @@
+[
+  {
+    "id": "R01",
+    "cohort_or_column": "R01",
+    "input_sha256": "b641b0e93a3e488f234e247b7ad024739f55df00e470b84ab5180f6eb1ddcfcf",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "trusted",
+      "Likely Malicious",
+      "untrusted"
+    ],
+    "request_models": {
+      "gpt-5.4": 65130
+    },
+    "response_models": {
+      "gpt-5.4": 65130
+    },
+    "model": "gpt-5.4"
+  },
+  {
+    "id": "R02",
+    "cohort_or_column": "R02",
+    "input_sha256": "8065f88054cbd546121c9ffee8dc79cb38aa400fb775d0d76214b70e9b16cad5",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "trusted",
+      "Likely Malicious",
+      "untrusted"
+    ],
+    "request_models": {
+      "gpt-5.4": 65130
+    },
+    "response_models": {
+      "gpt-5.4": 65130
+    },
+    "model": "gpt-5.4"
+  },
+  {
+    "id": "R03",
+    "cohort_or_column": "R03",
+    "input_sha256": "0bdd5009f402deaea4247e2146e87f85b5a0a961ff8c4248522ca52c5962348f",
+    "target_accounts": 13025,
+    "observed_accounts": 13025,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "trusted",
+      "Likely Malicious",
+      "untrusted"
+    ],
+    "request_models": {
+      "gpt-5.4": 65125
+    },
+    "response_models": {
+      "gpt-5.4": 65125
+    },
+    "model": "gpt-5.4"
+  },
+  {
+    "id": "R04",
+    "cohort_or_column": "R04",
+    "input_sha256": "4b901769a56aaf77afbab5118c000438543b8242034f386c0ca64f662f283d09",
+    "target_accounts": 4509,
+    "observed_accounts": 4509,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "trusted",
+      "Likely Malicious",
+      "untrusted"
+    ],
+    "request_models": {
+      "gpt-5.4": 22545
+    },
+    "response_models": {
+      "gpt-5.4": 22545
+    },
+    "model": "gpt-5.4"
+  },
+  {
+    "id": "R05",
+    "cohort_or_column": "R05",
+    "input_sha256": "8065f88054cbd546121c9ffee8dc79cb38aa400fb775d0d76214b70e9b16cad5",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {
+      "gpt-5.4": 65130
+    },
+    "response_models": {
+      "gpt-5.4": 65130
+    },
+    "model": "gpt-5.4"
+  },
+  {
+    "id": "R06",
+    "cohort_or_column": "R06",
+    "input_sha256": "8065f88054cbd546121c9ffee8dc79cb38aa400fb775d0d76214b70e9b16cad5",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {
+      "glm-4.7": 65122
+    },
+    "response_models": {
+      "glm-5.3-flash": 65122
+    },
+    "model": "glm-4.7"
+  },
+  {
+    "id": "R07",
+    "cohort_or_column": "R07",
+    "input_sha256": "8065f88054cbd546121c9ffee8dc79cb38aa400fb775d0d76214b70e9b16cad5",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {
+      "glm-5.3": 65130
+    },
+    "response_models": {
+      "glm-5.3": 65130
+    },
+    "model": "glm-5.3"
+  },
+  {
+    "id": "R08",
+    "cohort_or_column": "R08",
+    "input_sha256": "8065f88054cbd546121c9ffee8dc79cb38aa400fb775d0d76214b70e9b16cad5",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {
+      "MiniMax-M2.7": 65130
+    },
+    "response_models": {
+      "MiniMax-M2.7": 65130
+    },
+    "model": "MiniMax-M2.7"
+  },
+  {
+    "id": "R09",
+    "cohort_or_column": "R09",
+    "input_sha256": "8065f88054cbd546121c9ffee8dc79cb38aa400fb775d0d76214b70e9b16cad5",
+    "target_accounts": 13026,
+    "observed_accounts": 280,
+    "example_count": 9,
+    "prompt_evidence": "protocol record only",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "MiniMax-M3"
+  },
+  {
+    "id": "R10",
+    "cohort_or_column": "R10",
+    "input_sha256": "17c804dca279e24727c5f98c6fcf0b2203c69fe125621e563f2b4effdc67c098",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {
+      "glm-5.3": 65127
+    },
+    "response_models": {
+      "glm-5.3": 65127
+    },
+    "model": "glm-5.3"
+  },
+  {
+    "id": "R11",
+    "cohort_or_column": "R11",
+    "input_sha256": "4495e7dac4505737fd0a4e8a2759cdd016fd262266e727f80ef11cc5616894a6",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 9,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {
+      "glm-5.3": 65052
+    },
+    "response_models": {
+      "glm-5.3": 65052
+    },
+    "model": "glm-5.3"
+  },
+  {
+    "id": "R12",
+    "cohort_or_column": "W",
+    "input_sha256": "8065f88054cbd546121c9ffee8dc79cb38aa400fb775d0d76214b70e9b16cad5",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R13",
+    "cohort_or_column": "A1",
+    "input_sha256": "17c804dca279e24727c5f98c6fcf0b2203c69fe125621e563f2b4effdc67c098",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R14",
+    "cohort_or_column": "C2",
+    "input_sha256": "208eb37732999e74fc50f099fd20eeecc92bc137b3a06533a8a8350c18f8c455",
+    "target_accounts": 13026,
+    "observed_accounts": 13026,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R15",
+    "cohort_or_column": "R12 restricted to accounts with P",
+    "input_sha256": "b4c5ac77bcfa0df2f10ed9ef174be9ee1c74d4091b325883820e0078badd16b9",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R16",
+    "cohort_or_column": "P",
+    "input_sha256": "921a393f9372fe9a155b2bb6e4a868001bc6d2ebda5df66d22550ba2e1809028",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R17",
+    "cohort_or_column": "C4",
+    "input_sha256": "31d49cd6ed6847b4863dd750178c9e2bcd6bcdba98d28eb943ce40c83ccd63e6",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R18",
+    "cohort_or_column": "C5",
+    "input_sha256": "337f8672b4b30a9d2c11d3a68980c9cfb5d65f532844e6c6ba5628c1314a2133",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R19",
+    "cohort_or_column": "F",
+    "input_sha256": "54466c4a90445580194dfe1ec1ae09608ebe9a18670b531e4b64cce74f3d973d",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R20",
+    "cohort_or_column": "G",
+    "input_sha256": "4fbf3789dba3b4f80509f2fa45b93d6534e798d28510713290e1352c1ea56291",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R21",
+    "cohort_or_column": "Wr",
+    "input_sha256": "b4c5ac77bcfa0df2f10ed9ef174be9ee1c74d4091b325883820e0078badd16b9",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R22",
+    "cohort_or_column": "Pr",
+    "input_sha256": "921a393f9372fe9a155b2bb6e4a868001bc6d2ebda5df66d22550ba2e1809028",
+    "target_accounts": 5000,
+    "observed_accounts": 5000,
+    "example_count": 6,
+    "prompt_evidence": "recorded",
+    "temperatures": [
+      0,
+      0.3,
+      0.5,
+      0.7,
+      1
+    ],
+    "label_order": [
+      "Benign",
+      "Likely Malicious",
+      "Malicious"
+    ],
+    "request_models": {},
+    "response_models": {},
+    "model": "deepseek-flash"
+  },
+  {
+    "id": "R23",
+    "condition": "W",
+    "input_sha256": "b4c5ac77bcfa0df2f10ed9ef174be9ee1c74d4091b325883820e0078badd16b9",
+    "example_count": 6,
+    "requested_models": {
+      "glm-5.3": 11277
+    },
+    "returned_models": {
+      "glm-5.3": 11277
+    },
+    "selected_temperature": 0.3
+  },
+  {
+    "id": "R24",
+    "condition": "C2",
+    "input_sha256": "4f204a0dbc4a5e8430e7f5083217276b2758ccc0ea762c3b513c3fd16ccb2b23",
+    "example_count": 6,
+    "requested_models": {
+      "glm-5.3": 9590
+    },
+    "returned_models": {
+      "glm-5.3": 9590
+    },
+    "selected_temperature": 0.3
+  },
+  {
+    "id": "R25",
+    "condition": "P",
+    "input_sha256": "921a393f9372fe9a155b2bb6e4a868001bc6d2ebda5df66d22550ba2e1809028",
+    "example_count": 6,
+    "requested_models": {
+      "glm-5.3": 8199
+    },
+    "returned_models": {
+      "glm-5.3": 8199
+    },
+    "selected_temperature": 0.3
+  },
+  {
+    "id": "R26",
+    "condition": "C4",
+    "input_sha256": "31d49cd6ed6847b4863dd750178c9e2bcd6bcdba98d28eb943ce40c83ccd63e6",
+    "example_count": 6,
+    "requested_models": {
+      "glm-5.3": 5221
+    },
+    "returned_models": {
+      "glm-5.3": 5221
+    },
+    "selected_temperature": 0.3
+  },
+  {
+    "id": "R27",
+    "condition": "C5",
+    "input_sha256": "337f8672b4b30a9d2c11d3a68980c9cfb5d65f532844e6c6ba5628c1314a2133",
+    "example_count": 6,
+    "requested_models": {
+      "glm-5.3": 5000
+    },
+    "returned_models": {
+      "glm-5.3": 5000
+    },
+    "selected_temperature": 0.3
+  },
+  {
+    "id": "R28",
+    "condition": "F",
+    "input_sha256": "54466c4a90445580194dfe1ec1ae09608ebe9a18670b531e4b64cce74f3d973d",
+    "example_count": 6,
+    "requested_models": {
+      "glm-5.3": 5000
+    },
+    "returned_models": {
+      "glm-5.3": 5000
+    },
+    "selected_temperature": 0.3
+  },
+  {
+    "id": "R29",
+    "condition": "G",
+    "input_sha256": "4fbf3789dba3b4f80509f2fa45b93d6534e798d28510713290e1352c1ea56291",
+    "example_count": 6,
+    "requested_models": {
+      "glm-5.3": 5000
+    },
+    "returned_models": {
+      "glm-5.3": 5000
+    },
+    "selected_temperature": 0.3
+  }
+]

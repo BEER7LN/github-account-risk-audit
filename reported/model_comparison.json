@@ -1,0 +1,289 @@
+{
+  "distributions": {
+    "R05": {
+      "n": 13020,
+      "counts": {
+        "Likely Malicious": 4080,
+        "Benign": 8870,
+        "Malicious": 70
+      },
+      "flagged": 4150,
+      "flagged_share": 0.31874
+    },
+    "R06": {
+      "n": 13020,
+      "counts": {
+        "Likely Malicious": 7899,
+        "Benign": 4798,
+        "Malicious": 323
+      },
+      "flagged": 8222,
+      "flagged_share": 0.63149
+    },
+    "R07": {
+      "n": 13020,
+      "counts": {
+        "Malicious": 647,
+        "Likely Malicious": 8042,
+        "Benign": 4331
+      },
+      "flagged": 8689,
+      "flagged_share": 0.667358
+    },
+    "R08": {
+      "n": 13020,
+      "counts": {
+        "Likely Malicious": 5728,
+        "Benign": 7228,
+        "Malicious": 64
+      },
+      "flagged": 5792,
+      "flagged_share": 0.444854
+    },
+    "W": {
+      "n": 13020,
+      "counts": {
+        "Likely Malicious": 3031,
+        "Benign": 9924,
+        "Malicious": 65
+      },
+      "flagged": 3096,
+      "flagged_share": 0.237788
+    },
+    "R10": {
+      "n": 13020,
+      "counts": {
+        "Malicious": 7659,
+        "Likely Malicious": 4680,
+        "Benign": 681
+      },
+      "flagged": 12339,
+      "flagged_share": 0.947696
+    },
+    "R11": {
+      "n": 13020,
+      "counts": {
+        "Malicious": 7916,
+        "Likely Malicious": 4457,
+        "Benign": 647
+      },
+      "flagged": 12373,
+      "flagged_share": 0.950307
+    },
+    "R02": {
+      "n": 13020,
+      "counts": {
+        "Likely Malicious": 9499,
+        "trusted": 3354,
+        "untrusted": 167
+      },
+      "flagged": 9666,
+      "flagged_share": 0.742396
+    },
+    "v10.1": {
+      "n": 13020,
+      "counts": {
+        "Likely Malicious": 3887,
+        "Benign": 9062,
+        "Malicious": 71
+      },
+      "flagged": 3958,
+      "flagged_share": 0.303994
+    },
+    "demo_count": {
+      "n": 6687,
+      "counts": {
+        "Likely Malicious": 1411,
+        "Benign": 5241,
+        "Malicious": 35
+      },
+      "flagged": 1446,
+      "flagged_share": 0.21624
+    }
+  },
+  "coverage": {
+    "R02": {
+      "accounts": 13020,
+      "five_valid": 13020,
+      "fewer_than_five": 0
+    },
+    "R05": {
+      "accounts": 13020,
+      "five_valid": 13018,
+      "fewer_than_five": 2
+    },
+    "R06": {
+      "accounts": 13020,
+      "five_valid": 12785,
+      "fewer_than_five": 235
+    },
+    "R07": {
+      "accounts": 13020,
+      "five_valid": 12770,
+      "fewer_than_five": 250
+    },
+    "R08": {
+      "accounts": 13020,
+      "five_valid": 13020,
+      "fewer_than_five": 0
+    },
+    "R10": {
+      "accounts": 13020,
+      "five_valid": 13004,
+      "fewer_than_five": 16
+    },
+    "R11": {
+      "accounts": 13020,
+      "five_valid": 12950,
+      "fewer_than_five": 70
+    }
+  },
+  "four_model_agreement": {
+    "flagged_by_k_models": {
+      "0": 3508,
+      "1": 1503,
+      "2": 1995,
+      "3": 2696,
+      "4": 3318
+    },
+    "unanimous_share": 0.52427,
+    "pairwise_binary_agreement": {
+      "GPT-5.4|GLM-5.3-Flash": 0.668664,
+      "GPT-5.4|GLM-5.3": 0.634178,
+      "GPT-5.4|MiniMax-M2.7": 0.75914,
+      "GLM-5.3-Flash|GLM-5.3": 0.863671,
+      "GLM-5.3-Flash|MiniMax-M2.7": 0.762212,
+      "GLM-5.3|MiniMax-M2.7": 0.73172
+    },
+    "agreement_with_DeepSeek_W": {
+      "GPT-5.4": 0.820123,
+      "GLM-5.3-Flash": 0.601843,
+      "GLM-5.3": 0.565975,
+      "MiniMax-M2.7": 0.738863
+    },
+    "W_flagged_also_flagged_by": {
+      "GPT-5.4": 0.79199,
+      "GLM-5.3-Flash": 0.990633,
+      "GLM-5.3": 0.990633,
+      "MiniMax-M2.7": 0.886305
+    }
+  },
+  "count_in_target_only_GLM53": {
+    "n": 13020,
+    "any_change": 10015,
+    "share": 0.769201,
+    "flag_to_first": 116,
+    "first_to_flag": 3766,
+    "to_Malicious": 7020,
+    "matrix": {
+      "Benign->Benign": 565,
+      "Benign->Likely Malicious": 2873,
+      "Benign->Malicious": 893,
+      "Likely Malicious->Benign": 114,
+      "Likely Malicious->Likely Malicious": 1801,
+      "Likely Malicious->Malicious": 6127,
+      "Malicious->Benign": 2,
+      "Malicious->Likely Malicious": 6,
+      "Malicious->Malicious": 639
+    }
+  },
+  "dates_removed_GLM53": {
+    "n": 13020,
+    "any_change": 2107,
+    "share": 0.161828,
+    "flag_to_first": 139,
+    "first_to_flag": 173,
+    "to_Malicious": 1029,
+    "matrix": {
+      "Benign->Benign": 508,
+      "Benign->Likely Malicious": 169,
+      "Benign->Malicious": 4,
+      "Likely Malicious->Benign": 137,
+      "Likely Malicious->Likely Malicious": 3518,
+      "Likely Malicious->Malicious": 1025,
+      "Malicious->Benign": 2,
+      "Malicious->Likely Malicious": 770,
+      "Malicious->Malicious": 6887
+    }
+  },
+  "system_context_GPT54": {
+    "n": 13020,
+    "any_change": 9104,
+    "share": 0.699232,
+    "flag_to_first": 5578,
+    "first_to_flag": 62,
+    "to_Malicious": 70,
+    "matrix": {
+      "Likely Malicious->Benign": 5577,
+      "Likely Malicious->Likely Malicious": 3916,
+      "Likely Malicious->Malicious": 6,
+      "trusted->Benign": 3292,
+      "trusted->Likely Malicious": 62,
+      "trusted->Malicious": 0,
+      "untrusted->Benign": 1,
+      "untrusted->Likely Malicious": 102,
+      "untrusted->Malicious": 64
+    }
+  },
+  "two_demonstration_labels_exchanged_DeepSeek": {
+    "n": 13020,
+    "any_change": 970,
+    "share": 0.074501,
+    "flag_to_first": 47,
+    "first_to_flag": 909,
+    "to_Malicious": 10,
+    "matrix": {
+      "Benign->Benign": 9015,
+      "Benign->Likely Malicious": 909,
+      "Benign->Malicious": 0,
+      "Likely Malicious->Benign": 47,
+      "Likely Malicious->Likely Malicious": 2974,
+      "Likely Malicious->Malicious": 10,
+      "Malicious->Benign": 0,
+      "Malicious->Likely Malicious": 4,
+      "Malicious->Malicious": 61
+    }
+  },
+  "count_in_demonstrations_only_DeepSeek_pilots": {
+    "accounts_with_five_valid_votes_in_both": 6644,
+    "no_count": {
+      "n": 6644,
+      "counts": {
+        "Likely Malicious": 1905,
+        "Benign": 4693,
+        "Malicious": 46
+      },
+      "flagged": 1951,
+      "flagged_share": 0.293648
+    },
+    "count_in_demonstrations": {
+      "n": 6644,
+      "counts": {
+        "Likely Malicious": 1400,
+        "Benign": 5209,
+        "Malicious": 35
+      },
+      "flagged": 1435,
+      "flagged_share": 0.215984
+    },
+    "transition": {
+      "n": 6644,
+      "any_change": 917,
+      "share": 0.138019,
+      "flag_to_first": 707,
+      "first_to_flag": 191,
+      "to_Malicious": 4,
+      "matrix": {
+        "Benign->Benign": 4502,
+        "Benign->Likely Malicious": 191,
+        "Benign->Malicious": 0,
+        "Likely Malicious->Benign": 707,
+        "Likely Malicious->Likely Malicious": 1194,
+        "Likely Malicious->Malicious": 4,
+        "Malicious->Benign": 0,
+        "Malicious->Likely Malicious": 15,
+        "Malicious->Malicious": 31
+      }
+    }
+  }
+}

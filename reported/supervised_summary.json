@@ -1,0 +1,112 @@
+{
+  "AUC_V": {
+    "LR|shared3": 0.497568,
+    "LR|added12": 0.58066,
+    "LR|top15": 0.559684,
+    "LR|all35": 0.635746,
+    "RF|shared3": 0.59802,
+    "RF|added12": 0.62216,
+    "RF|top15": 0.614591,
+    "RF|all35": 0.675237,
+    "GB|shared3": 0.629111,
+    "GB|added12": 0.587269,
+    "GB|top15": 0.62252,
+    "GB|all35": 0.688815
+  },
+  "AUC_VP_LR": {
+    "LR|shared3": 0.491861,
+    "LR|added12": 0.59441,
+    "LR|top15": 0.569681,
+    "LR|all35": 0.583922
+  },
+  "permutation": {
+    "observed_mean_BA": 0.575334,
+    "B": 200,
+    "at_least_observed": 1,
+    "p_one_sided": 0.00995
+  },
+  "primary_comparison": {
+    "V": {
+      "delta_AUC": 0.062116,
+      "delta_AUC_CI95": [
+        -0.001366,
+        0.123852
+      ],
+      "delta_BA": 0.063392,
+      "delta_BA_CI95": [
+        0.013135,
+        0.1129
+      ]
+    },
+    "VP": {
+      "delta_AUC": 0.07782,
+      "delta_AUC_CI95": [
+        -0.01222,
+        0.166499
+      ],
+      "delta_BA": 0.073725,
+      "delta_BA_CI95": [
+        -0.001904,
+        0.147527
+      ]
+    }
+  },
+  "E5b": {
+    "shared3": {
+      "exposure": 0.465121,
+      "model_flagged": 2437,
+      "model_release": 0.0119,
+      "model_released_n": 29,
+      "common_n": 225,
+      "common_model_release": 0.013333,
+      "common_LLM_net": 0.395556
+    },
+    "added12": {
+      "exposure": 0.0,
+      "model_flagged": 2906,
+      "model_release": 0.0,
+      "model_released_n": 0,
+      "common_n": 301,
+      "common_model_release": 0.0,
+      "common_LLM_net": 0.38206
+    },
+    "top15": {
+      "exposure": 0.465121,
+      "model_flagged": 2951,
+      "model_release": 0.001355,
+      "model_released_n": 4,
+      "common_n": 307,
+      "common_model_release": 0.0,
+      "common_LLM_net": 0.384365
+    },
+    "all35": {
+      "exposure": 0.996067,
+      "model_flagged": 2305,
+      "model_release": 0.503688,
+      "model_released_n": 1161,
+      "common_n": 278,
+      "common_model_release": 0.334532,
+      "common_LLM_net": 0.402878
+    },
+    "all35_minus_upd": {
+      "exposure": 0.992134,
+      "model_flagged": 2378,
+      "model_release": 0.021026,
+      "model_released_n": 50,
+      "common_n": 283,
+      "common_model_release": 0.010601,
+      "common_LLM_net": 0.402827
+    }
+  },
+  "all35_update_date_contribution": 0.479826,
+  "populations": {
+    "V": 295,
+    "V_positive": 101,
+    "T": 251,
+    "T_positive": 151,
+    "VP": 147,
+    "VP_positive": 53,
+    "frame_5000": 5000,
+    "Rstar": 4831
+  }
+}

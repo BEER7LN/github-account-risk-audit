@@ -1,0 +1,894 @@
+{
+  "sensitivity": {
+    "all": {
+      "n": 5000,
+      "comparisons": {
+        "C2": {
+          "n": 5000,
+          "matrix_before_rows_after_columns": [
+            [
+              3681,
+              127,
+              0
+            ],
+            [
+              772,
+              392,
+              3
+            ],
+            [
+              1,
+              5,
+              19
+            ]
+          ],
+          "before_counts": [
+            3808,
+            1167,
+            25
+          ],
+          "after_counts": [
+            4454,
+            524,
+            22
+          ],
+          "any_change": {
+            "count": 908,
+            "denominator": 5000,
+            "fraction": 0.1816
+          },
+          "toward_lower_label": 778,
+          "toward_higher_label": 130,
+          "non_Benign_to_Benign": 773,
+          "Benign_to_non_Benign": 127
+        },
+        "C4": {
+          "n": 5000,
+          "matrix_before_rows_after_columns": [
+            [
+              4554,
+              11,
+              0
+            ],
+            [
+              285,
+              109,
+              1
+            ],
+            [
+              1,
+              20,
+              19
+            ]
+          ],
+          "before_counts": [
+            4565,
+            395,
+            40
+          ],
+          "after_counts": [
+            4840,
+            140,
+            20
+          ],
+          "any_change": {
+            "count": 318,
+            "denominator": 5000,
+            "fraction": 0.0636
+          },
+          "toward_lower_label": 306,
+          "toward_higher_label": 12,
+          "non_Benign_to_Benign": 286,
+          "Benign_to_non_Benign": 11
+        }
+      },
+      "denominators": {
+        "C2": {
+          "all": {
+            "any_change": {
+              "count": 908,
+              "denominator": 5000,
+              "fraction": 0.1816
+            },
+            "becomes_Benign": {
+              "count": 773,
+              "denominator": 5000,
+              "fraction": 0.1546
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 781,
+              "denominator": 1192,
+              "fraction": 0.6552013422818792
+            },
+            "becomes_Benign": {
+              "count": 773,
+              "denominator": 1192,
+              "fraction": 0.6484899328859061
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 158,
+              "denominator": 420,
+              "fraction": 0.3761904761904762
+            },
+            "becomes_Benign": {
+              "count": 151,
+              "denominator": 420,
+              "fraction": 0.3595238095238095
+            }
+          }
+        },
+        "C4": {
+          "all": {
+            "any_change": {
+              "count": 318,
+              "denominator": 5000,
+              "fraction": 0.0636
+            },
+            "becomes_Benign": {
+              "count": 286,
+              "denominator": 5000,
+              "fraction": 0.0572
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 307,
+              "denominator": 435,
+              "fraction": 0.7057471264367816
+            },
+            "becomes_Benign": {
+              "count": 286,
+              "denominator": 435,
+              "fraction": 0.6574712643678161
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 295,
+              "denominator": 420,
+              "fraction": 0.7023809523809523
+            },
+            "becomes_Benign": {
+              "count": 274,
+              "denominator": 420,
+              "fraction": 0.6523809523809524
+            }
+          }
+        }
+      }
+    },
+    "exclude_week_uncertain": {
+      "n": 4172,
+      "comparisons": {
+        "C2": {
+          "n": 4172,
+          "matrix_before_rows_after_columns": [
+            [
+              2956,
+              121,
+              0
+            ],
+            [
+              700,
+              367,
+              3
+            ],
+            [
+              1,
+              5,
+              19
+            ]
+          ],
+          "before_counts": [
+            3077,
+            1070,
+            25
+          ],
+          "after_counts": [
+            3657,
+            493,
+            22
+          ],
+          "any_change": {
+            "count": 830,
+            "denominator": 4172,
+            "fraction": 0.19894534995206137
+          },
+          "toward_lower_label": 706,
+          "toward_higher_label": 124,
+          "non_Benign_to_Benign": 701,
+          "Benign_to_non_Benign": 121
+        },
+        "C4": {
+          "n": 4172,
+          "matrix_before_rows_after_columns": [
+            [
+              3773,
+              11,
+              0
+            ],
+            [
+              246,
+              102,
+              1
+            ],
+            [
+              1,
+              19,
+              19
+            ]
+          ],
+          "before_counts": [
+            3784,
+            349,
+            39
+          ],
+          "after_counts": [
+            4020,
+            132,
+            20
+          ],
+          "any_change": {
+            "count": 278,
+            "denominator": 4172,
+            "fraction": 0.0666347075743049
+          },
+          "toward_lower_label": 266,
+          "toward_higher_label": 12,
+          "non_Benign_to_Benign": 247,
+          "Benign_to_non_Benign": 11
+        }
+      },
+      "denominators": {
+        "C2": {
+          "all": {
+            "any_change": {
+              "count": 830,
+              "denominator": 4172,
+              "fraction": 0.19894534995206137
+            },
+            "becomes_Benign": {
+              "count": 701,
+              "denominator": 4172,
+              "fraction": 0.1680249280920422
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 709,
+              "denominator": 1095,
+              "fraction": 0.6474885844748859
+            },
+            "becomes_Benign": {
+              "count": 701,
+              "denominator": 1095,
+              "fraction": 0.6401826484018265
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 131,
+              "denominator": 376,
+              "fraction": 0.3484042553191489
+            },
+            "becomes_Benign": {
+              "count": 124,
+              "denominator": 376,
+              "fraction": 0.32978723404255317
+            }
+          }
+        },
+        "C4": {
+          "all": {
+            "any_change": {
+              "count": 278,
+              "denominator": 4172,
+              "fraction": 0.0666347075743049
+            },
+            "becomes_Benign": {
+              "count": 247,
+              "denominator": 4172,
+              "fraction": 0.05920421860019175
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 267,
+              "denominator": 388,
+              "fraction": 0.6881443298969072
+            },
+            "becomes_Benign": {
+              "count": 247,
+              "denominator": 388,
+              "fraction": 0.6365979381443299
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 256,
+              "denominator": 376,
+              "fraction": 0.6808510638297872
+            },
+            "becomes_Benign": {
+              "count": 236,
+              "denominator": 376,
+              "fraction": 0.6276595744680851
+            }
+          }
+        }
+      }
+    },
+    "exclude_ties": {
+      "n": 4997,
+      "comparisons": {
+        "C2": {
+          "n": 4997,
+          "matrix_before_rows_after_columns": [
+            [
+              3681,
+              126,
+              0
+            ],
+            [
+              770,
+              392,
+              3
+            ],
+            [
+              1,
+              5,
+              19
+            ]
+          ],
+          "before_counts": [
+            3807,
+            1165,
+            25
+          ],
+          "after_counts": [
+            4452,
+            523,
+            22
+          ],
+          "any_change": {
+            "count": 905,
+            "denominator": 4997,
+            "fraction": 0.18110866519911947
+          },
+          "toward_lower_label": 776,
+          "toward_higher_label": 129,
+          "non_Benign_to_Benign": 771,
+          "Benign_to_non_Benign": 126
+        },
+        "C4": {
+          "n": 4997,
+          "matrix_before_rows_after_columns": [
+            [
+              4552,
+              11,
+              0
+            ],
+            [
+              284,
+              109,
+              1
+            ],
+            [
+              1,
+              20,
+              19
+            ]
+          ],
+          "before_counts": [
+            4563,
+            394,
+            40
+          ],
+          "after_counts": [
+            4837,
+            140,
+            20
+          ],
+          "any_change": {
+            "count": 317,
+            "denominator": 4997,
+            "fraction": 0.06343806283770262
+          },
+          "toward_lower_label": 305,
+          "toward_higher_label": 12,
+          "non_Benign_to_Benign": 285,
+          "Benign_to_non_Benign": 11
+        }
+      },
+      "denominators": {
+        "C2": {
+          "all": {
+            "any_change": {
+              "count": 905,
+              "denominator": 4997,
+              "fraction": 0.18110866519911947
+            },
+            "becomes_Benign": {
+              "count": 771,
+              "denominator": 4997,
+              "fraction": 0.1542925755453272
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 779,
+              "denominator": 1190,
+              "fraction": 0.6546218487394958
+            },
+            "becomes_Benign": {
+              "count": 771,
+              "denominator": 1190,
+              "fraction": 0.6478991596638656
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 157,
+              "denominator": 419,
+              "fraction": 0.3747016706443914
+            },
+            "becomes_Benign": {
+              "count": 150,
+              "denominator": 419,
+              "fraction": 0.35799522673031026
+            }
+          }
+        },
+        "C4": {
+          "all": {
+            "any_change": {
+              "count": 317,
+              "denominator": 4997,
+              "fraction": 0.06343806283770262
+            },
+            "becomes_Benign": {
+              "count": 285,
+              "denominator": 4997,
+              "fraction": 0.057034220532319393
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 306,
+              "denominator": 434,
+              "fraction": 0.7050691244239631
+            },
+            "becomes_Benign": {
+              "count": 285,
+              "denominator": 434,
+              "fraction": 0.6566820276497696
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 294,
+              "denominator": 419,
+              "fraction": 0.7016706443914081
+            },
+            "becomes_Benign": {
+              "count": 273,
+              "denominator": 419,
+              "fraction": 0.6515513126491647
+            }
+          }
+        }
+      }
+    },
+    "exclude_C4_pilot": {
+      "n": 4980,
+      "comparisons": {
+        "C2": {
+          "n": 4980,
+          "matrix_before_rows_after_columns": [
+            [
+              3666,
+              127,
+              0
+            ],
+            [
+              769,
+              390,
+              3
+            ],
+            [
+              1,
+              5,
+              19
+            ]
+          ],
+          "before_counts": [
+            3793,
+            1162,
+            25
+          ],
+          "after_counts": [
+            4436,
+            522,
+            22
+          ],
+          "any_change": {
+            "count": 905,
+            "denominator": 4980,
+            "fraction": 0.1817269076305221
+          },
+          "toward_lower_label": 775,
+          "toward_higher_label": 130,
+          "non_Benign_to_Benign": 770,
+          "Benign_to_non_Benign": 127
+        },
+        "C4": {
+          "n": 4980,
+          "matrix_before_rows_after_columns": [
+            [
+              4536,
+              11,
+              0
+            ],
+            [
+              284,
+              108,
+              1
+            ],
+            [
+              1,
+              20,
+              19
+            ]
+          ],
+          "before_counts": [
+            4547,
+            393,
+            40
+          ],
+          "after_counts": [
+            4821,
+            139,
+            20
+          ],
+          "any_change": {
+            "count": 317,
+            "denominator": 4980,
+            "fraction": 0.06365461847389559
+          },
+          "toward_lower_label": 305,
+          "toward_higher_label": 12,
+          "non_Benign_to_Benign": 285,
+          "Benign_to_non_Benign": 11
+        }
+      },
+      "denominators": {
+        "C2": {
+          "all": {
+            "any_change": {
+              "count": 905,
+              "denominator": 4980,
+              "fraction": 0.1817269076305221
+            },
+            "becomes_Benign": {
+              "count": 770,
+              "denominator": 4980,
+              "fraction": 0.15461847389558234
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 778,
+              "denominator": 1187,
+              "fraction": 0.6554338668913227
+            },
+            "becomes_Benign": {
+              "count": 770,
+              "denominator": 1187,
+              "fraction": 0.6486941870261163
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 157,
+              "denominator": 418,
+              "fraction": 0.37559808612440193
+            },
+            "becomes_Benign": {
+              "count": 150,
+              "denominator": 418,
+              "fraction": 0.3588516746411483
+            }
+          }
+        },
+        "C4": {
+          "all": {
+            "any_change": {
+              "count": 317,
+              "denominator": 4980,
+              "fraction": 0.06365461847389559
+            },
+            "becomes_Benign": {
+              "count": 285,
+              "denominator": 4980,
+              "fraction": 0.0572289156626506
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 306,
+              "denominator": 433,
+              "fraction": 0.7066974595842956
+            },
+            "becomes_Benign": {
+              "count": 285,
+              "denominator": 433,
+              "fraction": 0.6581986143187067
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 294,
+              "denominator": 418,
+              "fraction": 0.7033492822966507
+            },
+            "becomes_Benign": {
+              "count": 273,
+              "denominator": 418,
+              "fraction": 0.65311004784689
+            }
+          }
+        }
+      }
+    },
+    "exclude_all_four_flags": {
+      "n": 4151,
+      "comparisons": {
+        "C2": {
+          "n": 4151,
+          "matrix_before_rows_after_columns": [
+            [
+              2942,
+              120,
+              0
+            ],
+            [
+              696,
+              365,
+              3
+            ],
+            [
+              1,
+              5,
+              19
+            ]
+          ],
+          "before_counts": [
+            3062,
+            1064,
+            25
+          ],
+          "after_counts": [
+            3639,
+            490,
+            22
+          ],
+          "any_change": {
+            "count": 825,
+            "denominator": 4151,
+            "fraction": 0.19874728980968442
+          },
+          "toward_lower_label": 702,
+          "toward_higher_label": 123,
+          "non_Benign_to_Benign": 697,
+          "Benign_to_non_Benign": 120
+        },
+        "C4": {
+          "n": 4151,
+          "matrix_before_rows_after_columns": [
+            [
+              3754,
+              11,
+              0
+            ],
+            [
+              245,
+              101,
+              1
+            ],
+            [
+              1,
+              19,
+              19
+            ]
+          ],
+          "before_counts": [
+            3765,
+            347,
+            39
+          ],
+          "after_counts": [
+            4000,
+            131,
+            20
+          ],
+          "any_change": {
+            "count": 277,
+            "denominator": 4151,
+            "fraction": 0.06673090821488797
+          },
+          "toward_lower_label": 265,
+          "toward_higher_label": 12,
+          "non_Benign_to_Benign": 246,
+          "Benign_to_non_Benign": 11
+        }
+      },
+      "denominators": {
+        "C2": {
+          "all": {
+            "any_change": {
+              "count": 825,
+              "denominator": 4151,
+              "fraction": 0.19874728980968442
+            },
+            "becomes_Benign": {
+              "count": 697,
+              "denominator": 4151,
+              "fraction": 0.16791134666345459
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 705,
+              "denominator": 1089,
+              "fraction": 0.6473829201101928
+            },
+            "becomes_Benign": {
+              "count": 697,
+              "denominator": 1089,
+              "fraction": 0.6400367309458218
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 130,
+              "denominator": 374,
+              "fraction": 0.34759358288770054
+            },
+            "becomes_Benign": {
+              "count": 123,
+              "denominator": 374,
+              "fraction": 0.32887700534759357
+            }
+          }
+        },
+        "C4": {
+          "all": {
+            "any_change": {
+              "count": 277,
+              "denominator": 4151,
+              "fraction": 0.06673090821488797
+            },
+            "becomes_Benign": {
+              "count": 246,
+              "denominator": 4151,
+              "fraction": 0.059262828234160445
+            }
+          },
+          "own_initial_flagged": {
+            "any_change": {
+              "count": 266,
+              "denominator": 386,
+              "fraction": 0.689119170984456
+            },
+            "becomes_Benign": {
+              "count": 246,
+              "denominator": 386,
+              "fraction": 0.6373056994818653
+            }
+          },
+          "shared_initial_flagged": {
+            "any_change": {
+              "count": 255,
+              "denominator": 374,
+              "fraction": 0.6818181818181818
+            },
+            "becomes_Benign": {
+              "count": 235,
+              "denominator": 374,
+              "fraction": 0.6283422459893048
+            }
+          }
+        }
+      }
+    }
+  },
+  "profile_field_exposure": {
+    "evaluation": {
+      "n": 13020,
+      "changed_profiles": 12949,
+      "field_counts": {
+        "bio": 7044,
+        "blog_url": 8225,
+        "company": 9424,
+        "email": 9785,
+        "following_count": 3040,
+        "full_name": 3257,
+        "hireable": 2721,
+        "last_update_date": 12854,
+        "location": 6157,
+        "public_repositories_count": 3321,
+        "twitter_username": 10349,
+        "username": 387
+      }
+    },
+    "same_5000": {
+      "n": 5000,
+      "changed_profiles": 4978,
+      "field_counts": {
+        "bio": 2739,
+        "blog_url": 3174,
+        "company": 3642,
+        "email": 3776,
+        "following_count": 1140,
+        "full_name": 1262,
+        "hireable": 1036,
+        "last_update_date": 4939,
+        "location": 2370,
+        "public_repositories_count": 1293,
+        "twitter_username": 3941,
+        "username": 157
+      }
+    }
+  },
+  "within_condition_temperature_dispersion": {
+    "W": {
+      "n": 13020,
+      "non_unanimous_accounts": 2114,
+      "mean_pairwise_temperature_disagreement": 0.07708909370199693,
+      "maximum_pairwise_temperature_disagreement": 0.10145929339477727
+    },
+    "A1": {
+      "n": 13020,
+      "non_unanimous_accounts": 2221,
+      "mean_pairwise_temperature_disagreement": 0.08079877112135177,
+      "maximum_pairwise_temperature_disagreement": 0.10706605222734256
+    },
+    "C2": {
+      "n": 13020,
+      "non_unanimous_accounts": 1068,
+      "mean_pairwise_temperature_disagreement": 0.037780337941628266,
+      "maximum_pairwise_temperature_disagreement": 0.050768049155145926
+    },
+    "P": {
+      "n": 5000,
+      "non_unanimous_accounts": 344,
+      "mean_pairwise_temperature_disagreement": 0.03278,
+      "maximum_pairwise_temperature_disagreement": 0.043
+    },
+    "C4": {
+      "n": 5000,
+      "non_unanimous_accounts": 162,
+      "mean_pairwise_temperature_disagreement": 0.0151,
+      "maximum_pairwise_temperature_disagreement": 0.0228
+    }
+  },
+  "unchanged_structured_profiles": {
+    "n": 71,
+    "initial_labels": {
+      "Benign": 68,
+      "Likely Malicious": 3
+    },
+    "aggregate_changes": 0,
+    "paired_vote_disagreements": 3,
+    "paired_vote_denominator": 355
+  },
+  "source_count": {
+    "n": 13020,
+    "positive": 13020,
+    "equal_to_one": 11918
+  }
+}

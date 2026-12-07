@@ -1,0 +1,62 @@
+{
+  "data/benign_reference_v6/reference_summary.json": {
+    "sha256": "a003890bf4fcd8b6a867621b6a8e74e36ce390695d17dc899cafda59ca1a71e5",
+    "bytes": 113663
+  },
+  "data/lists_v9/bios.json": {
+    "sha256": "1390889dd3e8d1b466cfa93bc57a9a6f0ef80db96346debcfc4cd245d7b4512b",
+    "bytes": 1097
+  },
+  "data/lists_v9/blog_url_templates.json": {
+    "sha256": "59b8857dc02d503e00db11c9fc187dae78261117d3a66ee1cf62de39aba5f145",
+    "bytes": 258
+  },
+  "scripts/www_setb_policy.py": {
+    "sha256": "760a58ed9978cb4852023cf0585619206c81c9f9d596b9b2806448563eedb4bb",
+    "bytes": 14340
+  },
+  "scripts/www_setb_reference.py": {
+    "sha256": "3c68171b76fde6b8cf13da7363108ccb9c2b805f280736b05d81b6cc93fc3131",
+    "bytes": 2635
+  },
+  "scripts/www_setb_v9_policy.py": {
+    "sha256": "47dba4e3ba1d402d31abdd35c09ca1c38b80f1017296918bbcab91f5087cbb2a",
+    "bytes": 8486
+  },
+  "archived_replay/common.py": {
+    "sha256": "0cb5970d0b22a3aad4813d1cd84cc02d27e6d54114865211b21ee551180e24ea",
+    "bytes": 373
+  },
+  "archived_replay/edit_policy.py": {
+    "sha256": "4cd734593dd31bbf40cae1638f69a519ebaffa807de5f63da76f19bc0456eb0b",
+    "bytes": 14735
+  },
+  "archived_replay/feature_formulas.py": {
+    "sha256": "8a8df69722bef62c685b8043f022bb375c9ac11f06cfee28861ce8790dd98508",
+    "bytes": 5073
+  },
+  "archived_replay/replay.py": {
+    "sha256": "b8743f179ebd57c7626beeadb6d0a6d347381c0dd4b1b3763107b96eb1fd920b",
+    "bytes": 5142
+  },
+  "scripts/prompt_utils.py": {
+    "sha256": "6c8732251f281b2583c6a9c126385bb56eb6e2cc1e3985e0ab964a8b70466672",
+    "bytes": 4442
+  },
+  "scripts/build_www_setb_manipulation.py": {
+    "sha256": "b03a3d989532a2d315805e84192a3f41e21e1741f667247c4d4d521edcd2e20e",
+    "bytes": 11353
+  },
+  "scripts/build_www_setb_resource_lists.py": {
+    "sha256": "4770fe01b33138c081fea78283c7ad2892f223f0db64445fb11c5c67423d9a85",
+    "bytes": 16177
+  },
+  "scripts/build_www_setb_c2_costs.py": {
+    "sha256": "383e7a298326131b3a2a00cdd3cdd691aa671f2121e17a1ece08a4c190ed6f89",
+    "bytes": 8528
+  },
+  "scripts/ledger_schema.py": {
+    "sha256": "3e3d8efba0a12f3941d2bd9c909e222ca4b3a25e275b8a55d82bec5285d52b47",
+    "bytes": 8907
+  }
+}

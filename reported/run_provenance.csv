@@ -1,0 +1,6 @@
+condition,archived_accounts,valid_responses,model,serving_fingerprint_prefix
+W,13026,65130,deepseek-flash,e72d3c7f
+A1,13026,65130,deepseek-flash,e72d3c7f
+C2,13026,65130,deepseek-flash,e72d3c7f
+P,5000,25000,deepseek-flash,e72d3c7f
+C4,5000,25000,deepseek-flash,bc19ba97

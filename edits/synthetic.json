@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "sample_key": "synthetic-example",
+      "snapshot_at": "2000-01-01T00:00:00Z",
+      "original_age_days": 500,
+      "prompt_fields": {
+        "username": "example-local",
+        "full_name": null,
+        "email": null,
+        "location": null,
+        "blog_url": null,
+        "bio": null,
+        "company": null,
+        "twitter_username": null,
+        "hireable": false,
+        "profile_type": "User",
+        "followers_count": 2,
+        "following_count": 3,
+        "public_repositories_count": 1,
+        "created_at": "1998-08-19T00:00:00Z",
+        "last_update_date": "1999-12-27T00:00:00Z",
+        "malware_repositories_count": 1
+      }
+    }
+  ]
+}

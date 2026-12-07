@@ -1,0 +1,366 @@
+{
+  "frames": {
+    "evaluation": 13020,
+    "enriched": 5000,
+    "random_base": 300,
+    "random_base_determinate": 296,
+    "enriched_random_base_determinate": 147
+  },
+  "second_rating_coverage": {
+    "base/W_flagged": {
+      "double_rated": 73,
+      "total": 73
+    },
+    "base/W_Benign": {
+      "double_rated": 35,
+      "total": 223
+    },
+    "base/Unknown": {
+      "double_rated": 4,
+      "total": 4
+    },
+    "targeted/W_flagged": {
+      "double_rated": 44,
+      "total": 193
+    },
+    "targeted/W_Benign": {
+      "double_rated": 12,
+      "total": 59
+    },
+    "targeted/Unknown": {
+      "double_rated": 2,
+      "total": 2
+    }
+  },
+  "final_differs_from_initial": {
+    "all": 33,
+    "enriched_random_base": 13
+  },
+  "enriched_base": {
+    "W": {
+      "flagged_reference_risk": 20,
+      "flagged_reference_Benign": 16,
+      "exact_agreement": 87
+    },
+    "P": {
+      "flagged_reference_risk": 6,
+      "flagged_reference_Benign": 3,
+      "exact_agreement": 95
+    },
+    "constant_Benign_agreement": 94
+  },
+  "pair_decomposition": {
+    "pairs": 4982,
+    "counts": {
+      "enter_tie": 1984,
+      "unchanged": 2839,
+      "leave_tie": 115,
+      "reverse": 44
+    },
+    "contribution": {
+      "enter_tie": -0.09775,
+      "unchanged": 0.0,
+      "leave_tie": -0.0007,
+      "reverse": -0.00401
+    }
+  },
+  "GLM_base_296": {
+    "R07": {
+      "flagged_reference_risk": 87,
+      "flagged_reference_Benign": 120
+    },
+    "R10": {
+      "flagged_reference_risk": 96,
+      "flagged_reference_Benign": 184
+    }
+  },
+  "vote_histograms": {
+    "base_296/W": {
+      "reference_risk": [
+        46,
+        8,
+        8,
+        5,
+        4,
+        30
+      ],
+      "reference_Benign": [
+        150,
+        6,
+        5,
+        6,
+        9,
+        19
+      ],
+      "auc": 0.6607
+    },
+    "base_296/S": {
+      "reference_risk": [
+        7,
+        0,
+        2,
+        4,
+        4,
+        84
+      ],
+      "reference_Benign": [
+        38,
+        15,
+        3,
+        5,
+        17,
+        117
+      ],
+      "auc": 0.6205
+    },
+    "base_296/W_J": {
+      "reference_risk": [
+        74,
+        6,
+        2,
+        3,
+        4,
+        12
+      ],
+      "reference_Benign": [
+        178,
+        8,
+        3,
+        1,
+        0,
+        5
+      ],
+      "auc": 0.5936
+    },
+    "enriched_base_147/W": {
+      "reference_risk": [
+        23,
+        5,
+        5,
+        2,
+        3,
+        15
+      ],
+      "reference_Benign": [
+        73,
+        3,
+        2,
+        4,
+        4,
+        8
+      ],
+      "auc": 0.6742
+    },
+    "enriched_base_147/S": {
+      "reference_risk": [
+        3,
+        0,
+        1,
+        2,
+        0,
+        47
+      ],
+      "reference_Benign": [
+        14,
+        6,
+        2,
+        2,
+        7,
+        63
+      ],
+      "auc": 0.6073
+    },
+    "enriched_base_147/W_J": {
+      "reference_risk": [
+        40,
+        5,
+        1,
+        2,
+        2,
+        3
+      ],
+      "reference_Benign": [
+        83,
+        6,
+        2,
+        1,
+        0,
+        2
+      ],
+      "auc": 0.5672
+    },
+    "enriched_base_147/P": {
+      "reference_risk": [
+        42,
+        4,
+        1,
+        1,
+        0,
+        5
+      ],
+      "reference_Benign": [
+        88,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "auc": 0.5718
+    },
+    "enriched_base_147/P_J": {
+      "reference_risk": [
+        51,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "reference_Benign": [
+        92,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "auc": 0.5086
+    },
+    "enriched_base_147/C_5": {
+      "reference_risk": [
+        48,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "reference_Benign": [
+        90,
+        1,
+        0,
+        0,
+        3,
+        0
+      ],
+      "auc": 0.526
+    }
+  },
+  "selectivity": {
+    "random_base": 296,
+    "enriched_random_base": 147,
+    "random_base_raw": {
+      "reference_risk": {
+        "W_flagged": 39,
+        "Benign_after_edit": 24,
+        "edit_release": 61.54
+      },
+      "reference_Benign": {
+        "W_flagged": 34,
+        "Benign_after_edit": 29,
+        "edit_release": 85.29
+      }
+    },
+    "enriched_base": {
+      "reference_risk": {
+        "W_flagged": 20,
+        "Benign_after_edit": 15,
+        "edit_release": 75.0,
+        "Benign_after_rerun": 2,
+        "rerun_release": 10.0,
+        "net_release": 65.0
+      },
+      "reference_Benign": {
+        "W_flagged": 16,
+        "Benign_after_edit": 14,
+        "edit_release": 87.5,
+        "Benign_after_rerun": 4,
+        "rerun_release": 25.0,
+        "net_release": 62.5
+      },
+      "net_difference_risk_minus_Benign": {
+        "point": 2.5,
+        "CI95": [
+          -40.0,
+          45.45
+        ],
+        "valid_draws": 10000
+      }
+    }
+  },
+  "agreement": {
+    "all": {
+      "accounts": 554,
+      "double_rated": 170,
+      "single_rated": 384,
+      "determinate_pairs": 164,
+      "kappa3": 0.54,
+      "kappa3_CI95": [
+        0.435,
+        0.642
+      ],
+      "kappa2": 0.622,
+      "kappa2_CI95": [
+        0.501,
+        0.732
+      ],
+      "final_differs_from_first_rating": 33,
+      "across_Benign_boundary": 23
+    },
+    "random_base": {
+      "accounts": 300,
+      "double_rated": 112,
+      "single_rated": 188,
+      "determinate_pairs": 108,
+      "kappa3": 0.521,
+      "kappa3_CI95": [
+        0.383,
+        0.645
+      ],
+      "kappa2": 0.629,
+      "kappa2_CI95": [
+        0.477,
+        0.759
+      ],
+      "final_differs_from_first_rating": 23,
+      "across_Benign_boundary": 17
+    },
+    "enriched_random_base": {
+      "accounts": 150,
+      "double_rated": 54,
+      "single_rated": 96,
+      "determinate_pairs": 51,
+      "kappa3": 0.441,
+      "kappa3_CI95": [
+        0.265,
+        0.616
+      ],
+      "kappa2": 0.57,
+      "kappa2_CI95": [
+        0.323,
+        0.765
+      ],
+      "final_differs_from_first_rating": 13,
+      "across_Benign_boundary": 9
+    },
+    "final_label_source": {
+      "agreed": 122,
+      "agreed_Unknown": 6,
+      "joint_decision": 48,
+      "single_rating": 384
+    }
+  },
+  "initial_ratings_auc": {
+    "n": 147,
+    "reference_risk": 58,
+    "reference_Benign": 89,
+    "auc_W": 0.6715,
+    "auc_P": 0.5762,
+    "diff": -0.0953,
+    "diff_95": [
+      -0.166,
+      -0.026
+    ]
+  }
+}
