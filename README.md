@@ -54,7 +54,9 @@ The builder uses `edits/synthetic.json` by default and writes to a new file. Sup
 
 Public datasets are stored in `data/`; human-reference aggregates are in `reported/reference_summary.json`, `reported/reference_checks.json` and `reported/glm53_reference.json`. `data/reference_allocation.csv` contains group counts, without individual human labels. Collection, annotation and request timestamps are omitted from the released datasets and run metadata. The field definitions retain account creation and update dates because they are experimental inputs. Dates in `edits/synthetic.json` are fictional example values.
 
-The public data omit account identities, original profile and demonstration content, raw service records, individual human labels and training vectors. Public counts support single-condition AUC and agreement calculations. Historical inference, original-input reconstruction, paired human-reference intervals and model fitting require additional restricted records.
+[Human reference annotations](data/human_annotations/) include 554 shuffled records with release-specific random IDs. Run `python data/human_annotations/verify.py` to check initial ratings, second ratings, adjudications and final labels against the reported agreement statistics. Row order and IDs do not link these ratings to model outputs.
+
+The public data omit account identities, original profile and demonstration content, raw service records, a crosswalk between human ratings and model outputs, and training vectors. Public counts support single-condition AUC and agreement calculations. Historical inference, original-input reconstruction, paired human-reference intervals and model fitting require additional restricted records.
 
 With authorized access to the corresponding study package, run `python -m edits.replay --package PATH`, `python reference/calculate.py --package PATH` or `python reference/checks.py --package PATH`. In a separate Python 3.12 environment install `supervised/requirements.txt` and run `python supervised/train.py --package PATH` to check inputs. Add `--output NEW_PRIVATE_DIRECTORY` to fit the models and save private predictions.
 
