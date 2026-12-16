@@ -8,13 +8,13 @@ from pathlib import Path
 
 import numpy as np
 
-from analysis.comparisons import compare
+from analysis.comparisons import compare, flag_overlap
 from analysis.tables import additional_tables
 from analysis.paired import summarize
 from analysis.glm import summarize_glm
 from analysis.margins import paired_tests
 from analysis.supplement import check_design, reference_metrics
-from analysis.tables import save_tables, table10
+from analysis.tables import save_tables, table5
 from analysis.supervised import aggregate_scores
 from protocols.scoring import majority_label
 
@@ -236,7 +236,7 @@ def compute(fresh):
             design["vote_mass_net_difference"],
             archive["composition"]["vote_mass_all_5000"]["difference"],
         ),
-        "Figure 1 composition",
+        "Composition",
     )
     for subset, arms in design["sensitivity"].items():
         archived = appendix["sensitivity"][subset]["denominators"]
@@ -274,16 +274,16 @@ def compute(fresh):
     )
     extra = compare(rows, ROOT / "data", estimates, fresh)
     require(
-        [r["n"] for r in extra["table_9"][::2]] == [608, 1132, 1132, 2128],
+        [r["n"] for r in extra["table_S15"][::2]] == [608, 1132, 1132, 2128],
         "Vector strata",
     )
     require(
         np.allclose(
-            [v["difference_pp"] for v in extra["table_7"]],
+            [v["difference_pp"] for v in extra["table_S4"]],
             [-10.31, -9.68, -13.19, -4.77, -6.51, -4.04, -7.93],
             atol=0.005,
         ),
-        "Table 7",
+        "Table S4",
     )
     require(
         [extra["rerun_baselines"][k]["edit_Benign"] for k in ("matched", "joint")]
@@ -304,6 +304,16 @@ def compute(fresh):
             and np.isclose(actual["estimate"], base["difference"]),
             "Vote depth " + k,
         )
+    overlap = {"DeepSeek": flag_overlap(frame), "GLM-5.3": second.pop("flag_overlap")}
+    require(
+        [
+            overlap[m][k]["n"]
+            for m in ("DeepSeek", "GLM-5.3")
+            for k in ("profile_only", "both", "enriched_only")
+        ]
+        == [772, 420, 15, 311, 2599, 533],
+        "Flag overlap",
+    )
     return {
         **extra,
         **additional_tables(
@@ -316,11 +326,13 @@ def compute(fresh):
             read_json("reported/reference_summary.json"),
             read_json("data/demonstration_overlap.json"),
             units,
+            read_json("reported/placebo_reference.json"),
         ),
+        "flag_overlap": overlap,
         "evaluation_accounts": len(rows),
         "enriched_accounts": len(frame),
         "glm53": second,
-        "table_10": table10(frame, estimates, second),
+        "table_5": table5(frame, estimates, second),
         "design_checks": design,
         "reference_metrics": reference,
         "paired_tests": paired_tests(paired),
@@ -352,12 +364,12 @@ if __name__ == "__main__":
         "--output", type=Path, help="Save the full machine-readable results as JSON."
     )
     parser.add_argument(
-        "--tables", type=Path, help="Write Tables 4-16, S10, S19, S24 and S25 as CSV."
+        "--tables", type=Path, help="Write the numerical tables as CSV files."
     )
     parser.add_argument(
         "--figures",
         type=Path,
-        help="Render the five paper figures as PDFs (requires matplotlib).",
+        help="Render the seven paper figures as PDFs (requires matplotlib).",
     )
     args = parser.parse_args()
     result = compute(args.resample)
@@ -369,7 +381,6 @@ if __name__ == "__main__":
         render(
             args.figures,
             result,
-            read_json("reported/paired_edits.json"),
             read_json("reported/reference_summary.json")["final_reference"],
         )
     if args.output:

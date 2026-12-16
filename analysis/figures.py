@@ -5,20 +5,16 @@ import matplotlib
 matplotlib.use("Agg")
 
 
-def render(out, result, paired, reference):
+def render(out, result, reference):
     out.mkdir(parents=True, exist_ok=True)
     with matplotlib.rc_context():
-        from analysis.plots import distributions
+        from analysis.plots import composition
 
-        distributions.draw(out, result["model_distributions"])
+        composition.draw(out, result)
     with matplotlib.rc_context():
-        from analysis.plots import strata
+        from analysis.plots import placebo
 
-        strata.draw(out, result["design_checks"])
-    with matplotlib.rc_context():
-        from analysis.plots import populations
-
-        populations.draw(out, paired)
+        placebo.draw(out, result)
     with matplotlib.rc_context():
         from analysis.plots import roc
 
@@ -28,6 +24,18 @@ def render(out, result, paired, reference):
                 "enriched_base"
             ][c]["threshold_roc"]
         roc.render(out, frame)
+    with matplotlib.rc_context():
+        from analysis.plots import shares
+
+        shares.draw(out, result)
+    with matplotlib.rc_context():
+        from analysis.plots import landscape
+
+        landscape.draw(out, result)
+    with matplotlib.rc_context():
+        from analysis.plots import strata
+
+        strata.draw(out, result["design_checks"])
     with matplotlib.rc_context():
         from analysis.plots import agreement
 

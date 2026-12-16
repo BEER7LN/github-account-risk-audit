@@ -1,7 +1,7 @@
 import csv
 
 
-def table10(frame, effects, glm):
+def table5(frame, effects, glm):
     net, placebo = effects["net"], effects["placebo"]
     one = glm["deepseek_temperature_03"]
     own = glm["own_flagged"]
@@ -149,7 +149,7 @@ def save_tables(out, result):
 
     out.mkdir(parents=True, exist_ok=True)
     write(
-        "table_4.csv",
+        "table_S3.csv",
         [
             {
                 "pair": pair,
@@ -167,9 +167,22 @@ def save_tables(out, result):
             for pair, item in result["protocol_transitions"].items()
         ],
     )
-    for number in range(5, 17):
-        write(f"table_{number}.csv", result[f"table_{number}"])
-    write("table_S19.csv", result["table_S19"])
+    for key in (
+        "table_4",
+        "table_5",
+        "table_6_vote_ranking",
+        "table_6_aggregate_label",
+        "table_7",
+        "table_S4",
+        "table_S14",
+        "table_S15",
+        "table_S17",
+        "table_S23",
+        "table_S24",
+        "table_S25",
+    ):
+        write(key + ".csv", result[key])
+    write("table_S27.csv", result["table_S27"])
     glm = result["glm53"]
     temperatures = []
     for c, series in glm["temperature_response"].items():
@@ -184,9 +197,9 @@ def save_tables(out, result):
                 }
                 for t, v in series[k].items()
             )
-    write("table_S24.csv", temperatures)
+    write("table_S32.csv", temperatures)
     write(
-        "table_S25.csv",
+        "table_S33.csv",
         [
             {
                 "fields_changed": k,
@@ -199,7 +212,7 @@ def save_tables(out, result):
         ],
     )
     write(
-        "table_S10.csv",
+        "table_S12.csv",
         [
             {
                 "pair": pair,
@@ -217,8 +230,66 @@ def save_tables(out, result):
     )
 
 
+def placebo_rows(placebo, reference):
+    w = reference["deepseek"]["enriched_base"]["W"]
+    rank, label = [], []
+    for c, entry in placebo["conditions"].items():
+        pos = entry["reference_risk_vote_histogram"]
+        neg = entry["reference_Benign_vote_histogram"]
+        p, n = sum(pos), sum(neg)
+        auc = sum(k * (sum(neg[:i]) + 0.5 * neg[i]) for i, k in enumerate(pos)) / (
+            p * n
+        )
+        op = entry["aggregate_operating_point"]
+        j = op["tp"] / p - op["fp"] / n
+        if (
+            (p, n) != (w["positive"], w["negative"])
+            or abs(auc - entry["auc"]) > 1e-6
+            or abs(j - op["youden_j"]) > 1e-6
+            or abs(auc - w["auc"] - entry["auc_minus_W"]) > 1e-6
+            or abs(j - w["youden_j"] - entry["j_minus_W"]) > 1e-6
+        ):
+            raise ValueError("Placebo reference")
+        rank.append(
+            {
+                "frame": "enriched_base_147",
+                "condition": c,
+                "zero_votes": pos[0] + neg[0],
+                "auc": auc,
+                "auc_minus_W": auc - w["auc"],
+                "archived_difference_low95": entry["auc_minus_W_bootstrap95"][0],
+                "archived_difference_high95": entry["auc_minus_W_bootstrap95"][1],
+                "archived_low95": None,
+                "archived_high95": None,
+            }
+        )
+        label.append(
+            {
+                "frame": "enriched_base",
+                "condition": c,
+                "TPR": op["tp"] / p,
+                "FPR": op["fp"] / n,
+                "J": j,
+                "balanced_accuracy": (1 + j) / 2,
+                "J_minus_W": j - w["youden_j"],
+                "archived_low95": None,
+                "archived_high95": None,
+                "archived_difference_low95": entry["j_minus_W_bootstrap95"][0],
+                "archived_difference_high95": entry["j_minus_W_bootstrap95"][1],
+            }
+        )
+    return rank, label
+
+
+def after_enriched_P(rows, frame, extra):
+    i = next(
+        i for i, v in enumerate(rows) if v["frame"] == frame and v["condition"] == "P"
+    )
+    return rows[: i + 1] + extra + rows[i + 1 :]
+
+
 def additional_tables(
-    frame, effects, design, model, reference, checks, archive, overlap, units
+    frame, effects, design, model, reference, checks, archive, overlap, units, placebo
 ):
     t5, t6, t8, t11, t15, hist = [], [], [], [], [], []
     for key, arm, entry in (
@@ -258,7 +329,7 @@ def additional_tables(
             name = "enriched_fullbundle_own" if arm == "joint" else arm + "_" + group
             effect = effects["composition" if group == "both5" else "net"][name]
             if abs((a - b) / len(selected) - effect["estimate"]) > 1e-9:
-                raise ValueError("Table 6 denominator")
+                raise ValueError("Table 4 denominator")
             t6.append(
                 {
                     "group": group,
@@ -400,10 +471,15 @@ def additional_tables(
                 ),
             }
         )
+    rank, label = placebo_rows(placebo, reference)
+    tables = reference_tables(archive["final_reference"], reference)
+    tables["table_6_aggregate_label"] = after_enriched_P(
+        tables["table_6_aggregate_label"], "enriched_base", label
+    )
     return {
-        **reference_tables(archive["final_reference"], reference),
-        "table_5": t5,
-        "table_6": sorted(
+        **tables,
+        "table_S17": t5,
+        "table_4": sorted(
             t6,
             key=lambda v: (
                 ("own", "allfive", "benignvote", "shared", "both5").index(v["group"]),
@@ -412,20 +488,23 @@ def additional_tables(
                 ),
             ),
         ),
-        "table_8": t8,
-        "table_11": t11,
-        "table_15": t15,
-        "table_S19": hist,
+        "table_S14": t8,
+        "table_6_vote_ranking": after_enriched_P(t11, "enriched_base_147", rank),
+        "table_7": t15,
+        "table_S27": hist,
     }
 
 
 def reference_tables(data, reference):
-    rows = {f"table_{n}": [] for n in (12, 13, 14, 16)}
+    rows = {
+        k: []
+        for k in ("table_6_aggregate_label", "table_S23", "table_S24", "table_S25")
+    }
     for group, complete in (("base", "all"), ("enriched_base", "enriched")):
         for c, record in data["frames"][group]["conditions"].items():
             s = reference["deepseek"][group][c]
             op = record["aggregate_operating_point"]
-            rows["table_12"].append(
+            rows["table_6_aggregate_label"].append(
                 {
                     "frame": group,
                     "condition": c,
@@ -462,7 +541,7 @@ def reference_tables(data, reference):
                     raise ValueError("Reference matrix")
                 flags[tag + "_risk_flagged"] = tp
                 flags[tag + "_Benign_flagged"] = fp
-                rows["table_14"].append(
+                rows["table_S24"].append(
                     {
                         "frame": frame,
                         "condition": c,
@@ -478,14 +557,14 @@ def reference_tables(data, reference):
                         "precision": tp / (tp + fp),
                     }
                 )
-            rows["table_13"].append(flags)
+            rows["table_S23"].append(flags)
         for frame in (group, complete):
             for pair, q in data["release"][frame].items():
                 base = q["reference_risk"]
                 w = q.get("weighted_risk") or {}
                 num = base["initial_flags_to_Benign"]["count"]
                 den = base["flagged_before"]
-                rows["table_16"].append(
+                rows["table_S25"].append(
                     {
                         "frame": frame,
                         "pair": pair,
@@ -499,15 +578,15 @@ def reference_tables(data, reference):
                         "flagged_after": base["flagged_after"],
                     }
                 )
-    rows["table_14"] = [
-        v for v in rows["table_14"] if v["frame"] in ("base", "enriched_base")
+    rows["table_S24"] = [
+        v for v in rows["table_S24"] if v["frame"] in ("base", "enriched_base")
     ]
     order = ("base", "enriched_base", "all", "enriched")
     pairs = ("W-C2", "W-A1", "W-P", "P-C4", "P-C5", "W-C4")
-    rows["table_16"] = sorted(
+    rows["table_S25"] = sorted(
         (
             v
-            for v in rows["table_16"]
+            for v in rows["table_S25"]
             if v["pair"] != "W-A1" or v["frame"] in ("base", "all")
         ),
         key=lambda v: (order.index(v["frame"]), pairs.index(v["pair"])),

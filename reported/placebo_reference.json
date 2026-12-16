@@ -1,0 +1,47 @@
+{
+  "frame": "enriched_base",
+  "n": 147,
+  "reference_risk": 53,
+  "reference_Benign": 94,
+  "paired_resamples": 20000,
+  "conditions": {
+    "F": {
+      "paper_name": "\\tilde P",
+      "reference_risk_vote_histogram": [
+        37,
+        6,
+        4,
+        2,
+        0,
+        4
+      ],
+      "reference_Benign_vote_histogram": [
+        89,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "accounts_with_zero_non_benign_votes": 126,
+      "auc": 0.626154,
+      "aggregate_operating_point": {
+        "tp": 6,
+        "fp": 1,
+        "tpr": 0.113208,
+        "fpr": 0.010638,
+        "youden_j": 0.102569
+      },
+      "auc_minus_W": -0.048073,
+      "auc_minus_W_bootstrap95": [
+        -0.121256,
+        0.021932
+      ],
+      "j_minus_W": -0.104577,
+      "j_minus_W_bootstrap95": [
+        -0.255515,
+        0.046086
+      ]
+    }
+  }
+}

@@ -240,6 +240,16 @@ def estimates(rows, hist, Wt):
         "share_of_enriched_flags": round(float(SS.sum() / SP.sum()), 4),
     }
 
+    def segment(S):
+        point, _, n = reprel(S, "W")
+        return {"n": int(S.sum()), "repeat_Benign_pct": 100 * point, "repeat_n": n}
+
+    res["flag_overlap"] = {
+        "profile_only": segment(flag["W"] & ~flag["P"]),
+        "both": segment(flag["W"] & flag["P"]),
+        "enriched_only": {"n": int((flag["P"] & ~flag["W"]).sum())},
+    }
+
     def removal(a, b, mask):
         pt = 1 - (flag[b] & mask).sum() / (flag[a] & mask).sum()
         bs = 1 - (Wt @ f32(flag[b] & mask)) / (Wt @ f32(flag[a] & mask))

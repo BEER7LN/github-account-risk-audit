@@ -125,6 +125,27 @@ def inputs(rows, data):
     return list(ratios), matrix, cells, checks, pattern, operator, shuffle
 
 
+def flag_overlap(frame):
+    groups = {
+        "profile_only": [
+            r for r in frame if r["W_label"] != "B" and r["P_label"] == "B"
+        ],
+        "both": [r for r in frame if r["W_label"] != "B" and r["P_label"] != "B"],
+    }
+    result = {
+        k: {
+            "n": len(v),
+            "repeat_Benign_pct": 100 * sum(r["Wr_label"] == "B" for r in v) / len(v),
+            "repeat_n": len(v),
+        }
+        for k, v in groups.items()
+    }
+    result["enriched_only"] = {
+        "n": sum(r["W_label"] == "B" and r["P_label"] != "B" for r in frame)
+    }
+    return result
+
+
 def compare(rows, data, effects, fresh):
     names, matrix, cells, checks, pattern, operator, shuffle = inputs(rows, data)
     with np.load(data / "comparison_bootstrap.npz", allow_pickle=False) as z:
@@ -210,8 +231,8 @@ def compare(rows, data, effects, fresh):
         for k in ("minimal", "active")
     }
     return {
-        "table_7": reduction,
-        "table_9": vectors,
+        "table_S4": reduction,
+        "table_S15": vectors,
         "rerun_baselines": checks,
         "edit_patterns": pattern,
         "own_vector": strata,

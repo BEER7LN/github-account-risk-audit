@@ -19,6 +19,10 @@ plt.rcParams.update(
         "ytick.color": MUTED,
         "axes.linewidth": 0.6,
         "pdf.fonttype": 42,
+        "mathtext.fontset": "custom",
+        "mathtext.rm": "Charis SIL",
+        "mathtext.it": "Charis SIL:italic",
+        "mathtext.bf": "Charis SIL:bold",
     }
 )
 
